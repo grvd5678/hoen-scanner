@@ -1,0 +1,13 @@
+$kind: http-request
+name: Search by City - Shaleport
+method: POST
+url: 'http://localhost:8080/search'
+order: 2000
+headers:
+  - key: Content-Type
+    value: application/json
+body:
+  type: json
+  content: |-
+    {"city": "shaleport"}
+examples: './.resources/Search by City - Shaleport.resources/examples/'

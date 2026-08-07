@@ -1,0 +1,13 @@
+$kind: http-request
+name: Search by City - Rustburg
+method: POST
+url: 'http://localhost:8080/search'
+order: 3000
+headers:
+  - key: Content-Type
+    value: application/json
+body:
+  type: json
+  content: |-
+    {"city": "rustburg"}
+examples: './.resources/Search by City - Rustburg.resources/examples/'

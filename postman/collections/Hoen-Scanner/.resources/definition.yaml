@@ -1,0 +1,3 @@
+$kind: collection
+name: Hoen Scanner API
+description: API collection for the Hoen Scanner Dropwizard application - search for hotels and rental cars by city.

@@ -1,0 +1,25 @@
+$kind: http-example
+name: 200 OK - Petalborough Results
+request:
+  method: POST
+  url: 'http://localhost:8080/search'
+  headers:
+    - key: Content-Type
+      value: application/json
+  body:
+    type: json
+    content: |-
+      {"city": "petalborough"}
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    - key: Content-Type
+      value: application/json
+  body:
+    type: json
+    content: |-
+      [
+        {"city": "petalborough", "kind": "car", "title": "Rental Car Petalborough"},
+        {"city": "petalborough", "kind": "hotel", "title": "Petalborough Inn"}
+      ]

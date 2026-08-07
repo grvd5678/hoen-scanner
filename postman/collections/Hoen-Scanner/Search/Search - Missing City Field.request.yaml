@@ -1,0 +1,13 @@
+$kind: http-request
+name: Search - Missing City Field
+method: POST
+url: 'http://localhost:8080/search'
+order: 5000
+headers:
+  - key: Content-Type
+    value: application/json
+body:
+  type: json
+  content: |-
+    {}
+examples: './.resources/Search - Missing City Field.resources/examples/'

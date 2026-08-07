@@ -1,0 +1,13 @@
+$kind: http-request
+name: Search by City - Petalborough
+method: POST
+url: 'http://localhost:8080/search'
+order: 1000
+headers:
+  - key: Content-Type
+    value: application/json
+body:
+  type: json
+  content: |-
+    {"city": "petalborough"}
+examples: './.resources/Search by City - Petalborough.resources/examples/'

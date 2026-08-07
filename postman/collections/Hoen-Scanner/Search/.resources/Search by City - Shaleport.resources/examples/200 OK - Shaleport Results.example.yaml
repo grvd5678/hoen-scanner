@@ -1,0 +1,24 @@
+$kind: http-example
+name: 200 OK - Shaleport Results
+request:
+  method: POST
+  url: 'http://localhost:8080/search'
+  headers:
+    - key: Content-Type
+      value: application/json
+  body:
+    type: json
+    content: |-
+      {"city": "shaleport"}
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    - key: Content-Type
+      value: application/json
+  body:
+    type: json
+    content: |-
+      [
+        {"city": "shaleport", "kind": "hotel", "title": "Shaleport Hotel"}
+      ]

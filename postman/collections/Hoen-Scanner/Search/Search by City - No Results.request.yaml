@@ -1,0 +1,13 @@
+$kind: http-request
+name: Search by City - No Results
+method: POST
+url: 'http://localhost:8080/search'
+order: 4000
+headers:
+  - key: Content-Type
+    value: application/json
+body:
+  type: json
+  content: |-
+    {"city": "unknowncity"}
+examples: './.resources/Search by City - No Results.resources/examples/'
